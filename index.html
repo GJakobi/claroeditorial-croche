@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ponto Encantado — Contos em Croché: 12 Personagens de Amigurumi Passo a Passo (PT-PT)</title>
+  <meta name="description" content="12 personagens de conto em amigurumi com padrões carreira a carreira em Português de Portugal. PDF imprimível com acesso imediato e garantia de 15 dias." />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="canonical" href="https://croche.claroeditorial.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:site_name" content="Ponto Encantado" />
+  <meta property="og:title" content="Contos em Croché — 12 Personagens de Amigurumi Passo a Passo · Ponto Encantado" />
+  <meta property="og:description" content="Padrões claros em PT-PT com contagem exata de cada carreira, lista de fios em Portugal e acabamento sem buracos. Acesso imediato em PDF por 12,90 €." />
+  <meta property="og:url" content="https://croche.claroeditorial.com/" />
+  <meta property="og:image" content="https://croche.claroeditorial.com/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://croche.claroeditorial.com/assets/og-image.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <script src="config.js"></script>
+
+  <!-- Meta Pixel -->
+  <script>
+    (function () {
+      var pid = (window.SITE_CONFIG && window.SITE_CONFIG.pixelId) || "1497876189143913";
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', pid);
+      fbq('track', 'PageView');
+    })();
+  </script>
+
+  <style>
+    :root {
+      --bg: #FBF7F1;
+      --surface: #FFFFFF;
+      --surface-soft: #F5ECE4;
+      --plum: #4E2A3B;
+      --plum-dark: #341A26;
+      --terra: #C26242;
+      --terra-hover: #A95033;
+      --sage: #3B5F52;
+      --ink: #271E22;
+      --muted: #62545B;
+      --border: #E8DBD0;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    /* Top bar */
+    .topbar {
+      background: var(--plum-dark);
+      color: #F6ECEF;
+      font-size: 13px;
+      text-align: center;
+      padding: 9px 16px;
+      font-weight: 500;
+    }
+    header.site-header {
+      background: rgba(251, 247, 241, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+      gap: 16px;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--plum);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--terra); }
+    .header-meta { font-size: 13px; color: var(--muted); font-weight: 500; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--terra);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 16px 30px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px rgba(194, 98, 66, 0.28);
+      transition: transform 0.15s ease, background 0.15s ease;
+      text-align: center;
+    }
+    .btn:hover { background: var(--terra-hover); transform: translateY(-1px); }
+    .btn-block { width: 100%; }
+
+    /* Hero */
+    .hero { padding: 48px 0 56px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 38px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-block;
+      background: #F1E3DA;
+      color: var(--plum);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(32px, 4.2vw, 46px);
+      line-height: 1.14;
+      color: var(--plum-dark);
+      margin-bottom: 16px;
+    }
+    .hero-lead {
+      font-size: 17.5px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    .hero-checks {
+      list-style: none;
+      margin-bottom: 26px;
+      display: grid;
+      gap: 9px;
+    }
+    .hero-checks li {
+      position: relative;
+      padding-left: 26px;
+      font-size: 15.5px;
+      color: var(--ink);
+    }
+    .hero-checks li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--sage);
+      font-weight: 800;
+    }
+    .price-pill {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .price-now {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 34px;
+      font-weight: 700;
+      color: var(--plum);
+    }
+    .price-note { font-size: 13.5px; color: var(--muted); }
+    .micro-trust {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hero-media {
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 22px 48px rgba(52, 26, 38, 0.14);
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .hero-media img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+
+    /* Sections */
+    section.band { padding: 60px 0; }
+    section.band.alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-head { max-width: 720px; margin: 0 auto 36px; text-align: center; }
+    .section-head h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(26px, 3.2vw, 36px);
+      color: var(--plum-dark);
+      margin-bottom: 10px;
+      line-height: 1.2;
+    }
+    .section-head p { color: var(--muted); font-size: 16.5px; }
+
+    /* Grids & Cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .band.alt .card { background: var(--bg); }
+    .card h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      color: var(--plum);
+      margin-bottom: 8px;
+    }
+    .card p { font-size: 15px; color: var(--muted); }
+    .badge-num {
+      display: inline-block;
+      background: #EFE4DC;
+      color: var(--plum);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .badge-num.sage { background: #E3EFE9; color: var(--sage); }
+
+    /* Showcase split */
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .split img {
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 16px 36px rgba(52, 26, 38, 0.1);
+    }
+
+    /* Characters list */
+    .char-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 26px;
+    }
+    .char-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 14.5px;
+    }
+    .char-item strong { display: block; color: var(--plum-dark); margin-bottom: 2px; }
+    .char-item span { font-size: 12.5px; color: var(--muted); }
+
+    /* Offer box */
+    .offer-box {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 2px solid var(--plum);
+      border-radius: 22px;
+      padding: 36px 32px;
+      box-shadow: 0 22px 50px rgba(52, 26, 38, 0.12);
+    }
+    .offer-list { list-style: none; margin: 20px 0 26px; display: grid; gap: 11px; }
+    .offer-list li {
+      padding-left: 26px;
+      position: relative;
+      font-size: 15.5px;
+    }
+    .offer-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--terra);
+      font-weight: 700;
+    }
+    .guarantee-box {
+      background: #F2F8F5;
+      border: 1px solid #CDE0D7;
+      border-radius: 16px;
+      padding: 24px 26px;
+      max-width: 780px;
+      margin: 28px auto 0;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    .guarantee-seal {
+      flex: 0 0 74px;
+      height: 74px;
+      border-radius: 50%;
+      background: var(--sage);
+      color: #FFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      line-height: 1.1;
+      text-align: center;
+      font-size: 13px;
+    }
+    .guarantee-seal strong { font-size: 22px; }
+
+    /* FAQ */
+    .faq-wrap { max-width: 760px; margin: 0 auto; display: grid; gap: 12px; }
+    details.faq {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+    details.faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--plum-dark);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    details.faq summary::after { content: "+"; font-size: 20px; color: var(--terra); font-weight: 700; }
+    details.faq[open] summary::after { content: "−"; }
+    details.faq p { margin-top: 10px; font-size: 15px; color: var(--muted); }
+
+    /* Footer */
+    footer.site-footer {
+      background: var(--plum-dark);
+      color: #DFCED6;
+      padding: 36px 0;
+      font-size: 13.5px;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links button {
+      background: none;
+      border: none;
+      color: #FBF6F0;
+      text-decoration: underline;
+      cursor: pointer;
+      font: inherit;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 16, 22, 0.64);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+    .modal-backdrop[hidden] { display: none; }
+    .modal {
+      background: #FFFFFF;
+      max-width: 640px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 28px;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--muted);
+    }
+    .modal h3 { color: var(--plum); margin: 16px 0 6px; font-size: 16px; }
+    .modal p, .modal li { font-size: 14.5px; color: var(--muted); margin-bottom: 8px; }
+    .modal ul { padding-left: 18px; }
+
+    @media (max-width: 860px) {
+      .hero-grid, .split, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .char-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero { padding: 28px 0 40px; }
+      .offer-box { padding: 26px 20px; }
+      .guarantee-box { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Edição Digital em Português de Portugal (PT-PT) · Acesso Imediato em PDF · Garantia Incondicional de 15 Dias</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#"><span class="brand-dot"></span>Ponto Encantado</a>
+      <div class="header-meta">12 Personagens de Amigurumi · Claro Editorial</div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">Contos em Croché · PT-PT</span>
+          <h1>Crie 12 personagens de amigurumi encantadores — com padrões claros em português</h1>
+          <p class="hero-lead">Esqueça os padrões em inglês cheios de abreviaturas confusas. Siga cada carreira passo a passo, com contagem exata de pontos, e ofereça bonecos artesanais que os filhos, netos e sobrinhos vão guardar para sempre.</p>
+          <ul class="hero-checks">
+            <li><strong>12 personagens completos</strong> divididos em 4 módulos ilustrados e prontos a imprimir (A4)</li>
+            <li><strong>Mesmo para iniciantes:</strong> inclui Módulo 1 com anel mágico fechado, diminuição invisível e tabela PT-PT ↔ US/UK</li>
+            <li><strong>Bónus ao 7.º dia:</strong> 10 mini-acessórios intercambiáveis + etiquetas imprimíveis «Feito à mão com carinho»</li>
+          </ul>
+          <div class="price-pill">
+            <span class="price-now">12,90 €</span>
+            <span class="price-note">Pagamento único (IVA incluído) · Acesso imediato em PDF</span>
+          </div>
+          <!-- CTA 1 -->
+          <a class="btn" data-checkout-cta href="https://pay.hotmart.com/G109175172C?checkoutMode=10">Quero a Coleção Ponto Encantado (12,90 €) →</a>
+          <p class="micro-trust">Pagamento seguro via Hotmart (MB WAY, Multibanco, Cartão ou PayPal) · 15 dias de garantia incondicional</p>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero.jpg" alt="Personagens artesanais em amigurumi de croché feitos com fio de algodão" />
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY IT WORKS -->
+    <section class="band alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Um projeto relaxante para o fim de tarde, sem adivinhações</h2>
+          <p>Desenhámos cada página para que possa pousar o telemóvel ou imprimir em papel, escolher o seu novelo de algodão e desfrutar do processo do primeiro ao último ponto.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="badge-num">100% PT-PT</span>
+            <h3>Zero traduções automáticas</h3>
+            <p>Abreviaturas naturais em Português de Portugal (<code>AM</code>, <code>pb</code>, <code>aum</code>, <code>dim</code>) e referências de fios fáceis de encontrar nas retrosarias em Portugal.</p>
+          </div>
+          <div class="card">
+            <span class="badge-num sage">Contagem Exata</span>
+            <h3>Carreira a carreira verificada</h3>
+            <p>Cada linha termina com o total exato de pontos entre parênteses, evitando desvios, cabeças tortas ou peças assimétricas.</p>
+          </div>
+          <div class="card">
+            <span class="badge-num">Acabamento Limpo</span>
+            <h3>Sem buracos nem costuras visíveis</h3>
+            <p>Aprenda o anel mágico fechado, os aumentos desfasados e a diminuição invisível logo no Módulo 1 para obter um resultado delicado e duradouro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTION SHOWCASE -->
+    <section class="band">
+      <div class="container">
+        <div class="split">
+          <div>
+            <img src="assets/colecao.jpg" alt="Coleção completa de 12 personagens de conto em amigurumi" />
+          </div>
+          <div>
+            <span class="kicker">Os 12 Personagens da Coleção</span>
+            <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:32px;color:var(--plum-dark);line-height:1.2;margin-bottom:14px;">Três universos de histórias prontos a ganhar vida na sua agulha</h2>
+            <p style="color:var(--muted);margin-bottom:18px;">Da Raposa do Bosque ao Elefante das Nuvens, cada personagem tem entre 13 e 18 cm de altura — o tamanho ideal para brincar, decorar o quarto ou oferecer numa caixa de presente.</p>
+            <!-- CTA 2 -->
+            <a class="btn" data-checkout-cta href="https://pay.hotmart.com/G109175172C?checkoutMode=10">Aceder aos 12 Padrões Agora →</a>
+          </div>
+        </div>
+
+        <div class="char-grid">
+          <div class="char-item"><strong>1. Raposa do Bosque</strong><span>Módulo 2 · Floresta</span></div>
+          <div class="char-item"><strong>2. Coelho do Jardim</strong><span>Módulo 2 · Floresta</span></div>
+          <div class="char-item"><strong>3. Urso de Cachecol</strong><span>Módulo 2 · Floresta</span></div>
+          <div class="char-item"><strong>4. Coruja da Lua</strong><span>Módulo 2 · Floresta</span></div>
+          <div class="char-item"><strong>5. Pequena Princesa</strong><span>Módulo 3 · Reino e Mar</span></div>
+          <div class="char-item"><strong>6. Dragão Amigável</strong><span>Módulo 3 · Reino e Mar</span></div>
+          <div class="char-item"><strong>7. Baleia Azul</strong><span>Módulo 3 · Reino e Mar</span></div>
+          <div class="char-item"><strong>8. Polvo Marinheiro</strong><span>Módulo 3 · Reino e Mar</span></div>
+          <div class="char-item"><strong>9. Menino Aviador</strong><span>Módulo 4 · Clássicos</span></div>
+          <div class="char-item"><strong>10. Boneca Camponesa</strong><span>Módulo 4 · Clássicos</span></div>
+          <div class="char-item"><strong>11. Gatinho Dorminhoco</strong><span>Módulo 4 · Clássicos</span></div>
+          <div class="char-item"><strong>12. Elefante das Nuvens</strong><span>Módulo 4 · Clássicos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULES + MOCKUP -->
+    <section class="band alt">
+      <div class="container">
+        <div class="split">
+          <div>
+            <span class="kicker">O Que Recebe Imediatamente</span>
+            <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:32px;color:var(--plum-dark);line-height:1.2;margin-bottom:14px;">4 Módulos em PDF + Bónus de Acessórios e Etiquetas</h2>
+            <p style="color:var(--muted);margin-bottom:18px;">Pode consultar no telemóvel, tablet ou computador — ou imprimir em formato A4 para riscar cada carreira com lápis enquanto faz croché no sofá.</p>
+            <div class="grid-2" style="gap:14px;margin-bottom:22px;">
+              <div class="card" style="padding:16px;">
+                <h3>Módulo 1 · Bases</h3>
+                <p>Materiais, tabela PT-PT ↔ US/UK, anel mágico, diminuição invisível e segurança para crianças.</p>
+              </div>
+              <div class="card" style="padding:16px;">
+                <h3>Módulos 2, 3 e 4</h3>
+                <p>Os 12 personagens completos carreira a carreira, lista de cores e montagem detalhada.</p>
+              </div>
+            </div>
+            <!-- CTA 3 -->
+            <a class="btn" data-checkout-cta href="https://pay.hotmart.com/G109175172C?checkoutMode=10">Descarregar Coleção Completa (12,90 €) →</a>
+          </div>
+          <div>
+            <img src="assets/mockup.jpg" alt="Padrões de croché Ponto Encantado em PDF imprimível e tablet" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFER + GUARANTEE -->
+    <section class="band" id="oferta">
+      <div class="container">
+        <div class="offer-box">
+          <div style="text-align:center;">
+            <span class="kicker">Oferta Direta · Acesso Vitalício</span>
+            <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:32px;color:var(--plum-dark);margin-bottom:8px;">Contos em Croché — Ponto Encantado</h2>
+            <p style="color:var(--muted);">Tudo num só pacote digital em Português de Portugal, sem subscrições.</p>
+          </div>
+          <ul class="offer-list">
+            <li><strong>Módulo 1:</strong> Bases do Amigurumi, Tabela de Abreviaturas PT-PT e 5 Técnicas de Acabamento Limpo</li>
+            <li><strong>Módulo 2:</strong> Contos da Floresta (Raposa, Coelho, Urso de Cachecol e Coruja da Lua)</li>
+            <li><strong>Módulo 3:</strong> Contos do Reino e Mar (Pequena Princesa, Dragão Amigável, Baleia Azul e Polvo Marinheiro)</li>
+            <li><strong>Módulo 4:</strong> Clássicos e Presentes (Menino Aviador, Boneca Camponesa, Gatinho Dorminhoco e Elefante das Nuvens)</li>
+            <li><strong>Bónus (libertado no 7.º dia):</strong> 10 Mini-Acessórios Intercambiáveis + 6 Etiquetas Imprimíveis «Feito à mão com carinho»</li>
+          </ul>
+          <div style="text-align:center;margin-bottom:18px;">
+            <div class="price-now">12,90 €</div>
+            <div class="price-note">Preço final com IVA incluído · Pagamento único</div>
+          </div>
+          <!-- CTA 4 -->
+          <a class="btn btn-block" data-checkout-cta href="https://pay.hotmart.com/G109175172C?checkoutMode=10">Sim, Quero Começar os Meus Personagens Agora →</a>
+          <p class="micro-trust" style="text-align:center;">Acesso imediato por e-mail logo após a confirmação na Hotmart.</p>
+        </div>
+
+        <div class="guarantee-box">
+          <div class="guarantee-seal"><strong>15</strong>DIAS</div>
+          <div>
+            <h3 style="font-family:'Playfair Display',Georgia,serif;font-size:21px;color:var(--plum-dark);margin-bottom:6px;">Garantia Incondicional de 15 Dias</h3>
+            <p style="font-size:15px;color:var(--muted);">Descarregue os módulos, leia os padrões e experimente o primeiro personagem com calma. Se por qualquer motivo achar que esta coleção não é para si, basta pedir o reembolso diretamente na Hotmart num prazo de 15 dias e devolvemos 100% do valor (12,90 €), sem perguntas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="band alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Perguntas Frequentes</h2>
+        </div>
+        <div class="faq-wrap">
+          <details class="faq">
+            <summary>Nunca fiz amigurumi antes — consigo acompanhar os padrões?</summary>
+            <p>Sim. Se já sabe fazer corrente e ponto baixo, consegue acompanhar. O Módulo 1 explica passo a passo o anel mágico, a diminuição invisível, a troca de cor e a leitura das abreviaturas antes de começar o primeiro boneco.</p>
+          </details>
+          <details class="faq">
+            <summary>O produto é enviado pelos correios ou é digital?</summary>
+            <p>É um livro/coleção 100% digital em formato PDF (pronto a ler no telemóvel, tablet ou computador e formatado em A4 para imprimir em casa). Recebe o acesso aos 4 módulos imediatamente por e-mail após a compra.</p>
+          </details>
+          <details class="faq">
+            <summary>Quando recebo o Bónus dos 10 mini-acessórios e etiquetas?</summary>
+            <p>Os 4 módulos principais com os 12 personagens ficam disponíveis no momento da compra. O Bónus de 10 mini-acessórios e etiquetas imprimíveis é libertado automaticamente no 7.º dia na mesma área de membros Hotmart.</p>
+          </details>
+          <details class="faq">
+            <summary>Que fios devo comprar em Portugal?</summary>
+            <p>Qualquer fio 100% algodão de espessura Sport ou DK (cerca de 125 m por 50 g), disponível em retrosarias locais e lojas online em Portugal, trabalhado com agulha de 2,5 mm.</p>
+          </details>
+          <details class="faq">
+            <summary>Os bonecos são seguros para oferecer a bebés?</summary>
+            <p>No Módulo 1 incluímos orientações claras de segurança: para crianças com menos de 3 anos recomendamos sempre bordar os olhos com fio de algodão preto (como no Gatinho Dorminhoco) em vez de usar olhos de plástico.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Ponto Encantado · Claro Editorial</strong> — <span data-config="siteDomain">croche.claroeditorial.com</span><br />
+        Suporte: <a data-config-mailto href="mailto:contacto@claroeditorial.com" style="color:#FBF6F0;"><span data-config="supportEmail">contacto@claroeditorial.com</span></a>
+      </div>
+      <div class="footer-links">
+        <button type="button" data-open-modal="privacidade">Política de Privacidade (RGPD)</button>
+        <button type="button" data-open-modal="termos">Termos de Utilização</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Privacidade -->
+  <div class="modal-backdrop" id="modal-privacidade" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="priv-title">
+      <div class="modal-head">
+        <h2 id="priv-title">Política de Privacidade (RGPD)</h2>
+        <button class="modal-close" type="button" data-close-modal aria-label="Fechar">×</button>
+      </div>
+      <p>Esta política aplica-se ao site <span data-config="siteDomain">croche.claroeditorial.com</span>, operado por Claro Editorial (<span data-config="siteName">Ponto Encantado</span>).</p>
+      <h3>Dados tratados</h3>
+      <ul>
+        <li>Dados técnicos de navegação essenciais ao funcionamento da página.</li>
+        <li>Medição de campanhas através do Meta Pixel (páginas vistas e início de checkout). Pode gerir ou bloquear cookies nas definições do seu browser.</li>
+        <li>Dados de compra e faturação processados diretamente pela plataforma Hotmart segundo a respetiva política de privacidade. Não armazenamos dados de pagamento neste site.</li>
+      </ul>
+      <h3>Os seus direitos (RGPD)</h3>
+      <p>Pode solicitar acesso, retificação, apagamento ou limitação do tratamento dos seus dados escrevendo para <a data-config-mailto href="mailto:contacto@claroeditorial.com"><span data-config="supportEmail">contacto@claroeditorial.com</span></a>. Tem também o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD).</p>
+    </div>
+  </div>
+
+  <!-- Modal Termos -->
+  <div class="modal-backdrop" id="modal-termos" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="termos-title">
+      <div class="modal-head">
+        <h2 id="termos-title">Termos de Utilização</h2>
+        <button class="modal-close" type="button" data-close-modal aria-label="Fechar">×</button>
+      </div>
+      <p>Estes termos regulam a compra e utilização da coleção digital <strong>Contos em Croché — 12 Personagens de Amigurumi · Ponto Encantado</strong>, disponibilizada em <span data-config="siteDomain">croche.claroeditorial.com</span>.</p>
+      <h3>Entrega digital</h3>
+      <p>Produto 100% digital em PDF. Após confirmação do pagamento na Hotmart, o acesso aos 4 módulos principais é imediato por e-mail; o bónus de 10 mini-acessórios e etiquetas imprimíveis é libertado automaticamente no 7.º dia na mesma área de membros. Não existe envio físico.</p>
+      <h3>Garantia incondicional de 15 dias</h3>
+      <p>Dispõe de 15 dias de garantia incondicional a contar da compra. Caso deseje reembolso integral (12,90 €), pode solicitá-lo diretamente na Hotmart dentro desse prazo.</p>
+      <h3>Licença pessoal</h3>
+      <p>A licença dos ficheiros PDF é pessoal e intransmissível, sendo proibida a revenda ou redistribuição pública dos padrões. Pode oferecer ou utilizar livremente os bonecos artesanais que confecionar com as suas mãos.</p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var cfg = window.SITE_CONFIG || {};
+      document.querySelectorAll("[data-config]").forEach(function (el) {
+        var key = el.getAttribute("data-config");
+        if (cfg[key]) el.textContent = cfg[key];
+      });
+      document.querySelectorAll("[data-config-mailto]").forEach(function (el) {
+        if (cfg.supportEmail) el.setAttribute("href", "mailto:" + cfg.supportEmail);
+      });
+
+      /* Aplica SITE_CONFIG.checkoutUrl aos 4 CTAs e repassa UTMs + fbclid preservando ?checkoutMode=10 com um único '?' */
+      var incoming = new URLSearchParams(window.location.search);
+      document.querySelectorAll("a[data-checkout-cta]").forEach(function (link) {
+        var baseHref = cfg.checkoutUrl || link.getAttribute("href");
+        var url = new URL(baseHref, window.location.href);
+        incoming.forEach(function (value, key) {
+          if (key === "checkoutMode" && url.searchParams.has("checkoutMode")) return;
+          url.searchParams.set(key, value);
+        });
+        link.href = url.toString();
+        link.addEventListener("click", function () {
+          if (typeof window.fbq === "function") {
+            window.fbq("track", "InitiateCheckout", {
+              value: cfg.priceEur || 12.9,
+              currency: "EUR"
+            });
+          }
+        });
+      });
+
+      /* Modais acessíveis */
+      function openModal(name) {
+        var backdrop = document.getElementById("modal-" + name);
+        if (!backdrop) return;
+        backdrop.hidden = false;
+      }
+      function closeModal(backdrop) {
+        if (!backdrop) return;
+        backdrop.hidden = true;
+      }
+      document.querySelectorAll("[data-open-modal]").forEach(function (btn) {
+        btn.addEventListener("click", function () { openModal(btn.getAttribute("data-open-modal")); });
+      });
+      document.querySelectorAll(".modal-backdrop").forEach(function (backdrop) {
+        backdrop.addEventListener("click", function (e) { if (e.target === backdrop) closeModal(backdrop); });
+        var c = backdrop.querySelector("[data-close-modal]");
+        if (c) c.addEventListener("click", function () { closeModal(backdrop); });
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") document.querySelectorAll(".modal-backdrop:not([hidden])").forEach(closeModal);
+      });
+    })();
+  </script>
+</body>
+</html>
