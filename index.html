@@ -425,6 +425,56 @@
       .offer-box { padding: 26px 20px; }
       .guarantee-box { flex-direction: column; text-align: center; }
     }
+
+    /* Preview inside PDFs section */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 24px;
+    }
+    .preview-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 12px 28px rgba(45, 25, 34, 0.07);
+    }
+    .preview-card img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid #EFE4DB;
+    }
+    .preview-caption {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--muted);
+      text-align: center;
+      font-weight: 500;
+    }
+    .brand { white-space: nowrap; }
+
+    @media (max-width: 768px) {
+      .topbar { font-size: 11.5px; padding: 6px 10px; line-height: 1.3; }
+      .header-inner { padding: 10px 20px; }
+      .brand { font-size: 19px; gap: 0; }
+      .brand-dot { display: none; }
+      .header-meta { font-size: 11.5px; white-space: nowrap; }
+      .hero { padding: 14px 0 28px; }
+      .hero-grid { display: flex; flex-direction: column-reverse; gap: 14px; }
+      .hero-media { border-radius: 16px; }
+      .hero-media img { width: 100%; height: 220px; object-fit: cover; object-position: center 65%; }
+      .kicker { font-size: 11px; padding: 4px 11px; margin-bottom: 8px; }
+      h1 { font-size: 25px; line-height: 1.15; margin-bottom: 8px; }
+      .hero-lead { font-size: 14.5px; line-height: 1.42; margin-bottom: 12px; }
+      .hero-checks { display: none; }
+      .price-pill { margin-bottom: 10px; gap: 8px; }
+      .price-now { font-size: 28px; }
+      .price-note { font-size: 12.5px; }
+      .hero .btn { width: 100%; padding: 14px 20px; font-size: 15.5px; }
+      .micro-trust { font-size: 12px; margin-top: 8px; text-align: center; }
+      .preview-grid { grid-template-columns: 1fr; gap: 18px; }
+    }
   </style>
 </head>
 <body>
@@ -433,7 +483,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#"><span class="brand-dot"></span>Ponto Encantado</a>
-      <div class="header-meta">12 Personagens de Amigurumi · Claro Editorial</div>
+      <div class="header-meta">PT-PT · 12 Padrões PDF</div>
     </div>
   </header>
 
@@ -443,8 +493,8 @@
       <div class="container hero-grid">
         <div>
           <span class="kicker">Contos em Croché · PT-PT</span>
-          <h1>Crie 12 personagens de amigurumi encantadores — com padrões claros em português</h1>
-          <p class="hero-lead">Esqueça os padrões em inglês cheios de abreviaturas confusas. Siga cada carreira passo a passo, com contagem exata de pontos, e ofereça bonecos artesanais que os filhos, netos e sobrinhos vão guardar para sempre.</p>
+          <h1>12 personagens de conto em amigurumi, carreira a carreira</h1>
+          <p class="hero-lead">4 módulos ilustrados em <strong>Português de Portugal (PT-PT)</strong> com foto em cada personagem e contagem exata de pontos — mesmo que só saiba o ponto baixo.</p>
           <ul class="hero-checks">
             <li><strong>12 personagens completos</strong> divididos em 4 módulos ilustrados e prontos a imprimir (A4)</li>
             <li><strong>Mesmo para iniciantes:</strong> inclui Módulo 1 com anel mágico fechado, diminuição invisível e tabela PT-PT ↔ US/UK</li>
@@ -455,8 +505,8 @@
             <span class="price-note">Pagamento único (IVA incluído) · Acesso imediato em PDF</span>
           </div>
           <!-- CTA 1 -->
-          <a class="btn" data-checkout-cta href="https://pay.hotmart.com/G109175172C?checkoutMode=10">Quero a Coleção Ponto Encantado (12,90 €) →</a>
-          <p class="micro-trust">Pagamento seguro via Hotmart (MB WAY, Multibanco, Cartão ou PayPal) · 15 dias de garantia incondicional</p>
+          <a class="btn" data-checkout-cta href="https://pay.hotmart.com/G109175172C?checkoutMode=10">Quero os 12 Padrões (12,90&nbsp;€) →</a>
+          <p class="micro-trust">Pagamento seguro via Hotmart (Cartão, Multibanco ou PayPal) · 15 dias de garantia incondicional</p>
         </div>
         <div class="hero-media">
           <img src="assets/hero.jpg" alt="Personagens artesanais em amigurumi de croché feitos com fio de algodão" />
@@ -486,6 +536,28 @@
             <span class="badge-num">Acabamento Limpo</span>
             <h3>Sem buracos nem costuras visíveis</h3>
             <p>Aprenda o anel mágico fechado, os aumentos desfasados e a diminuição invisível logo no Módulo 1 para obter um resultado delicado e duradouro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PREVIEW INSIDE PDFS -->
+    <section class="band" id="por-dentro">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Páginas Reais do Material</span>
+          <h2>Veja por dentro dos padrões ilustrados</h2>
+          <p>Nada de folhas confusas só com texto: cada um dos 12 personagens inclui fotografia de referência, lista de materiais em Portugal e contagem exata carreira a carreira em A4 pronto a imprimir.</p>
+        </div>
+        <div class="preview-grid">
+          <div class="preview-card">
+            <img src="assets/preview-m2.png" alt="Exemplo real de página ilustrada do padrão da Raposa do Bosque em PT-PT" loading="lazy" />
+            <p class="preview-caption"><strong>Módulo 2 · 1. Raposa do Bosque:</strong> foto de referência + contagem exata de pontos em todas as carreiras</p>
+          </div>
+          <div class="preview-card">
+            <img src="assets/preview-padrao.png" alt="Mapa visual dos 12 personagens da coleção Ponto Encantado em PT-PT" loading="lazy" />
+            <p class="preview-caption"><strong>Módulo 1 · Mapa da Coleção:</strong> os 12 personagens ilustrados organizados por nível e tempo médio</p>
           </div>
         </div>
       </div>
